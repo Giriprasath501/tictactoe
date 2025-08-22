@@ -6,21 +6,48 @@ html, body {
 .container { 
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
     height: 100%;
 
       
 }
+.display{
+    font-size: 30px;
+    
+}
+.restart{
+    width: 70px;
+    height: 35px;
+    background-color: rgb(95, 162, 249);
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.start{
+    width: 70px;
+    height: 35px;
+    background-color: rgb(11, 191, 71);
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+}
 .tictac{
      display: grid;
      justify-content: center;
-     grid-template-columns: repeat(3, 1fr); 
+     grid-template-columns: repeat(3, 100px); 
+     grid-template-rows: repeat(3, 100px); 
      width: 300px; 
      height: 300px;
+     border: 1px solid black;
+     box-shadow: 0px 4px 6px rgba(0,0,0,0.5);
 
 }
 .tictac div {
     border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
     
 }
